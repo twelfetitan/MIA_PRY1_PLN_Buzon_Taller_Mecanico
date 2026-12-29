@@ -1,30 +1,73 @@
-# Buzón inteligente de un taller mecánico
+﻿# Buzón inteligente de un taller mecánico
 
-Proyecto individual de MIA · PLN.
+Proyecto de Modelos de Inteligencia Artificial (MIA).
 
-Clasificación de mensajes de clientes en cinco categorías: `averias`, `mantenimiento`, `presupuestos`, `citas` y `recambios`.
+Clasificación automática de mensajes de clientes en cinco categorías:
+averias, mantenimiento, presupuestos, citas y recambios.
 
-## Instalación (Windows / VS Code)
+## Instalación
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
+Python utilizado: 3.12.10.
 
-En VS Code, abre `notebook.ipynb` y selecciona el intérprete de `.venv` como kernel. Ejecuta todas las celdas en orden y guarda las salidas.
+Crear el entorno virtual:
 
-## Estado inicial
+    python -m venv .venv
 
-El notebook reproduce todavía el ejemplo de secretaría del instituto. El archivo `ejemplo_secretaria.csv` se conserva en la raíz para poder ejecutar el taller original. Más adelante se sustituirá por los datos propios en `data/`.
+Instalar las dependencias en Windows:
 
-La guía de etiquetado se redactará en `docs/guia_etiquetado.md` antes de crear los datos.
+    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 
-Tras comprobar el entorno se fijarán las versiones instaladas en `requirements.txt`:
+## Ejecución
 
-```powershell
-.\.venv\Scripts\python.exe -m pip freeze > requirements.txt
-```
+Abrir notebook.ipynb en Visual Studio Code, seleccionar el kernel
+del entorno .venv y ejecutar todas las celdas en orden.
 
-## Código y datos de partida
+La primera ejecución necesita conexión a Internet para descargar
+el modelo preentrenado de Hugging Face.
 
-`notebook.ipynb` y `ejemplo_secretaria.csv`: materiales del taller MIA_PRY1_PLN_03_Taller del profesor Jose Ramón Cebolla, IES Dr. Lluís Simarro.
+## Función principal
+
+clasificar(texto) devuelve un diccionario con la categoría,
+la confianza y el enfoque utilizado.
+
+Ejemplo:
+
+    clasificar("Quiero reservar una cita para el lunes")
+
+Resultado obtenido:
+
+    {"categoria": "citas", "confianza": 0.939, "enfoque": "entrenado"}
+
+Si la confianza es inferior al umbral de 0.5,
+el sistema devuelve "no lo sé".
+
+## Datos
+
+- data/mensajes_taller.csv: 200 mensajes sintéticos.
+- data/pares_genero.csv: 20 pares para evaluar el sesgo.
+- docs/guia_etiquetado.md: criterios de etiquetado.
+
+## Modelos y metodología
+
+- TF-IDF y regresión logística.
+- Transformer preentrenado Recognai/bert-base-spanish-wwm-cased-xnli.
+- Validación cruzada de cinco particiones.
+- Indicadores lingüísticos de intención.
+- Seudonimización y aumento contrafactual.
+
+## Resultados
+
+| Modelo | Exactitud | F1 macro | Tiempo por mensaje |
+|---|---:|---:|---:|
+| Entrenado | 78.3 % | 0.779 | 1.51 ms |
+| Zero-shot | 30.0 % | 0.235 | 155.30 ms |
+
+## Código reutilizado
+
+Funciones adaptadas del taller de MIA de Jose Ramón Cebolla
+(MIA_PRY1_PLN_03_Taller.ipynb).
+
+Se ha utilizado ChatGPT como asistencia en la generación de datos,
+programación, revisión y documentación del proyecto.
+
+Las limitaciones se detallan en docs/limitaciones.md.

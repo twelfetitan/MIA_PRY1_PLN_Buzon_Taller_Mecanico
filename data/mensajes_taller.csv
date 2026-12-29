@@ -1,0 +1,201 @@
+id,texto,categoria
+1,"El coche duerme en la calle cerca del mar, ¿hay algún cuidado especial contra la corrosión?",mantenimiento
+2,"Me interesa el kit de distribución sin la bomba de agua, ¿se vende por separado?",recambios
+3,Antes de comprar un coche de ocasión quiero saber el coste de una inspección completa en vuestro taller.,presupuestos
+4,"Vull comprar un parell d'eixugaparabrises davanters, quines mides teniu?",recambios
+5,Soy un cliente nuevo. ¿Ofrecéis algún precio conjunto para revisar dos coches de la misma familia?,presupuestos
+6,"Hola, quisiera cancelar mi cita del jueves porque me ha surgido un imprevisto.",citas
+7,"Desde que reposté da tirones al acelerar, antes iba perfecto.",averias
+8,"Hola, el pedal del freno se me va demasiado abajo y no frena como antes.",averias
+9,¿Es recomendable limpiar la válvula EGR como prevención en un coche con mucha circulación urbana?,mantenimiento
+10,Mi coche tiene diez años y nunca le he cambiado el refrigerante. ¿Toca hacerlo?,mantenimiento
+11,¿Tenéis algún turno libre a partir de las seis de la tarde?,citas
+12,Teniu bombetes H7 a la venda? No necessite que me les munteu.,recambios
+13,¿Hay disponibilidad para hacer una diagnosis esta semana?,citas
+14,"Vaig canviar l'oli fa huit mesos. He fet uns 12.000 km, seria hora de revisar-lo?",mantenimiento
+15,"Si os falla algún cliente hoy, ¿podríais reservarme ese turno para revisar la dirección?",citas
+16,Me hace falta una tapa de depósito de combustible; la mía se ha perdido.,recambios
+17,Quisiera conocer el intervalo recomendado para cambiar la correa de distribución.,mantenimiento
+18,Teniu algun espai lliure el dimecres de matí per a revisar el cotxe?,citas
+19,Escucho un zumbido en la rueda delantera que cambia al girar.,averias
+20,Me sale un charco de líquido rosa debajo del coche después de aparcar.,averias
+21,Soy el propietario del vehículo con matrícula ficticia 0000 AAA. Quería cambiar mi cita del jueves.,citas
+22,"Tinc un problema amb el cotxe: quan frene, el volant tremola molt.",averias
+23,¿Es necesario sustituir el líquido de frenos aunque el coche frene bien?,mantenimiento
+24,"Buenas, me han dicho que toca cambiar la distribución y quisiera reservar una cita.",citas
+25,¿Hay existencias de aceite 5W-30 con la homologación que pide el fabricante?,recambios
+26,¿Vendéis baterías de 70 Ah para llevármelas sin montaje?,recambios
+27,¿Conviene hacer una alineación de las ruedas después de montar neumáticos nuevos?,mantenimiento
+28,Necesito un presupuesto para montar un juego de escobillas nuevas aunque las actuales todavía funcionen.,presupuestos
+29,Mi coche vibra un montón cuando paso de 90 km/h.,averias
+30,¿Disponéis de neumáticos sueltos en medida 205/55 R16 para llevar sin montaje?,recambios
+31,"Portava dies sense problemes, però ara sent una olor de cremat quan conduïsc.",averias
+32,¿Podéis cambiar mi reserva del lunes a primera hora por el viernes al mediodía?,citas
+33,El coche hace un ruido como de chapa suelta al pasar por los baches.,averias
+34,El cierre centralizado solo cierra las puertas de atrás.,averias
+35,¿Podéis cancelar únicamente la cita del segundo vehículo y mantener la del primero?,citas
+36,Mi vehículo eléctrico está a punto de cumplir dos años. ¿Qué mantenimiento necesita?,mantenimiento
+37,"Buenas, soy conductora novel y no sé qué líquidos hay que comprobar habitualmente.",mantenimiento
+38,¿Cuánto vale el pomo de la palanca de cambios por separado?,recambios
+39,Tengo una mancha de aceite en el suelo y el nivel ha bajado bastante. ¿Es normal?,averias
+40,"Quin preu té el retrovisor dret, només la peça i sense instal·lació?",recambios
+41,Busque una bateria compatible amb el sistema start-stop del cotxe.,recambios
+42,No quiero esperar a que falle la batería; ¿cómo se comprueba su estado preventivamente?,mantenimiento
+43,"Hola soy Marta Ficticia, el limpiaparabrisas trasero se queda a mitad del cristal.",averias
+44,"Me han llegado dos confirmaciones con horas distintas, ¿cuál de ellas es mi cita real?",citas
+45,¿Tenéis filtros de aceite compatibles con un motor 1.2 de gasolina?,recambios
+46,Quin manteniment necessita un cotxe híbrid si quasi sempre circule per ciutat?,mantenimiento
+47,¿Podéis confirmarme a qué hora tengo asignada la revisión de mañana?,citas
+48,"¿Podéis calcular el coste de cambiar las dos bombillas delanteras, incluyendo la instalación?",presupuestos
+49,No necesito reparar nada ni reservar por ahora; solo averiguar cuándo vence el mantenimiento.,mantenimiento
+50,¿Me podéis confirmar cuánto tengo que pagar por la reparación del elevalunas?,presupuestos
+51,¿El precio que me disteis por reparar la dirección incluye impuestos?,presupuestos
+52,El aire acondicionado enfría poco y quisiera conocer el importe aproximado de comprobarlo y recargarlo.,presupuestos
+53,"Tengo el escape roto; no sé si conviene soldar o sustituir, ¿cuánto cuesta cada opción?",presupuestos
+54,"Tengo cita a las nueve, ¿puedo llegar a las nueve y media en vez de cancelar?",citas
+55,Voy a hacer un viaje largo y quiero saber qué puntos del coche debería revisar antes.,mantenimiento
+56,Desde ayer se enciende el testigo del motor y el coche pierde fuerza al subir cuestas. ¿Qué puede estar pasando?,averias
+57,"Necesito comprar una escobilla trasera de 30 cm, ¿os queda alguna?",recambios
+58,¿El espejo de recambio incluye la resistencia para desempañarlo?,recambios
+59,L'embragatge patina en quarta i el motor puja de revolucions sense guanyar velocitat.,averias
+60,¿Me podéis dar un presupuesto para cambiar las cuatro pastillas de freno con mano de obra?,presupuestos
+61,Quisiera un desglose de piezas y horas de trabajo para renovar la suspensión delantera.,presupuestos
+62,El sensor de aparcamiento pita sin que tenga nada detrás.,averias
+63,¿Habrá posibilidad de que me atendáis a primera hora del lunes?,citas
+64,Necesito un tapón nuevo para el depósito del líquido limpiaparabrisas.,recambios
+65,"La batería está fallando y no sé qué costará sustituirla, pero lo primero es concertar una cita.",citas
+66,Quería saber si limpiáis los bornes de la batería durante las revisiones habituales.,mantenimiento
+67,Quiero pintar el paragolpes entero y reparar un pequeño golpe. ¿Me orientáis sobre el importe?,presupuestos
+68,"El coche no pierde potencia ni da tirones, pero aparece un aviso de presión de aceite.",averias
+69,El motor se calienta mucho y la aguja sube casi al máximo en ciudad.,averias
+70,¿Trabajáis con alternadores reconstruidos para vender como recambio?,recambios
+71,"Quisiera pasar por el taller a recoger un recambio, ¿podéis asignarme una hora?",citas
+72,Busco un limpiador de inyectores que sea compatible con motores gasolina.,recambios
+73,Quería preguntar si en el mantenimiento de los 90.000 km miráis también los amortiguadores.,mantenimiento
+74,¿En cuánto me saldría reparar un pinchazo en un neumático?,presupuestos
+75,¿Disponéis de una correa auxiliar original o de una alternativa compatible?,recambios
+76,"No tengo ninguna avería, simplemente quiero preparar el coche para el invierno.",mantenimiento
+77,A ver si no tengo que hipotecarme: ¿cuánto sale cambiar el alternador con instalación?,presupuestos
+78,¿Para conservar la garantía hay que respetar los intervalos de servicio que marca el fabricante?,mantenimiento
+79,He comprado un vehículo de segunda mano y quiero poner al día su mantenimiento.,mantenimiento
+80,"Necesito el número de referencia de un fusible de 30 amperios, ¿lo tenéis en existencias?",recambios
+81,"Se ha roto el espejo derecho, ¿cuánto cobraríais por instalar uno nuevo?",presupuestos
+82,"¿Cuál es vuestro precio por sustituir el sensor de estacionamiento, con el recambio incluido?",presupuestos
+83,La ITV me ha rechazado por emisiones. ¿Qué precio tiene vuestra comprobación de gases?,presupuestos
+84,Soy Laura Imaginaria. ¿Podéis buscar mi cita de esta semana con el correo laura@example.com?,citas
+85,"wenas, m podeis dar hora para cambiar las ruedas el viernes?",citas
+86,Soy un conductor bastante novato y noto que el coche se desvía hacia la derecha.,averias
+87,La ventanilla del conductor baja sola unos centímetros después de cerrarla.,averias
+88,No quiero pedir un presupuesto aún; prefiero reservar un rato para explicaros el problema.,citas
+89,El coche hace ruido al frenar. ¿Me dais cita para que lo reviséis?,citas
+90,¿El sensor de temperatura que aparece en vuestro catálogo sirve para la versión diésel?,recambios
+91,Tengo que pasar la ITV el próximo mes y quiero saber qué comprende una revisión pre-ITV.,mantenimiento
+92,"Buenas tardes, necesito una estimación por escrito para sustituir la correa de distribución y la bomba de agua.",presupuestos
+93,¿Podéis apuntarme para el primer día que haya libre? Tengo la revisión pendiente.,citas
+94,presu para cambio de aceite y filtro en un 1.6 diesel plis,presupuestos
+95,El coche no tiene ninguna avería; únicamente quiero fijar fecha para la revisión anual.,citas
+96,¿Podéis orientarme sobre la profundidad mínima recomendable para cambiar los neumáticos antes del verano?,mantenimiento
+97,"Me preguntaba si le hace falta mantenimiento, porque últimamente le cuesta muchísimo arrancar.",averias
+98,¿Me podéis indicar si hay juntas de goma de distintos tamaños para el tapón del cárter?,recambios
+99,¿Cuánto costaría instalar una cámara de marcha atrás en un coche sin pantalla de origen?,presupuestos
+100,"El cotxe va bé, però vull preparar-lo abans de passar la ITV.",mantenimiento
+101,Se ha roto la antena de radio. ¿Tenéis una de sustitución que me pueda llevar?,recambios
+102,"El aire acondicionado ha dejado de enfriar, aunque el ventilador sigue funcionando.",averias
+103,ayuda!! se me a encendido el testigo ABS y no desaparece,averias
+104,Mi coche no arranca por un fallo del motor de arranque que ya han diagnosticado. ¿Vendéis ese recambio suelto?,recambios
+105,La puerta del copiloto no cierra. ¿Cuánto sería arreglar la cerradura?,presupuestos
+106,"No busco cita todavía, simplemente un precio orientativo por poner una batería nueva y montarla.",presupuestos
+107,Necessite anul·lar la cita que tenia per a demà a les deu.,citas
+108,"Necesito sustituir los neumáticos, ¿cuándo podría llevar el vehículo al taller?",citas
+109,¿Podéis avisarme en compras.ficticias@example.org cuando llegue el recambio que os pedí?,recambios
+110,¿Es posible adelantar la revisión que tengo el mes que viene?,citas
+111,¿Es posible comprar solo la carcasa de la llave sin el circuito electrónico?,recambios
+112,¿Tenéis algún hueco el martes por la tarde para una revisión general?,citas
+113,El cinturón del acompañante no se recoge y queda flojo.,averias
+114,Hola! ¿Cuándo toca rotar los neumáticos?,mantenimiento
+115,¿Podéis conseguir un juego de alfombrillas de goma específicas para mi modelo?,recambios
+116,"Perdón, al final no podré ir hoy. ¿Podemos reprogramar la visita?",citas
+117,¿Hace falta reservar hora para que me reviséis los niveles o atendéis sin cita?,citas
+118,Em podeu canviar la reserva al dissabte si obriu?,citas
+119,¿Puedo dejar el coche mañana al abrir y recogerlo cuando terminéis?,citas
+120,"Se descarga la batería cada noche, aunque la cambié hace dos meses.",averias
+121,¿Cuánto vale una revisión básica de aceite y filtros para un turismo de gasolina?,presupuestos
+122,¿Recomendáis comprobar la carga del climatizador antes del verano aunque enfríe bien?,mantenimiento
+123,Se me cala al llegar a los cruces incluso con el embrague pisado.,averias
+124,El coche me pierde refrigerante. ¿Qué coste aproximado tendría localizar la fuga y repararla?,presupuestos
+125,¿Qué referencia de filtro de habitáculo corresponde a un vehículo con climatizador automático?,recambios
+126,No necesito comprar la pieza suelta; quiero saber el coste total de reparar el ventilador.,presupuestos
+127,Tengo un arañazo en la puerta trasera. ¿Por cuánto se podría pintar?,presupuestos
+128,¿Se mide el desgaste de las pastillas aunque todavía no se haya encendido ningún aviso?,mantenimiento
+129,¿El aceite de la caja automática se cambia por tiempo o por kilometraje?,mantenimiento
+130,"Quant em costaria canviar l'oli i tots els filtres, amb IVA?",presupuestos
+131,"Quiero saber cuánto cuesta sustituir el líquido de la caja automática, todo incluido.",presupuestos
+132,"Buenos días, me gustaría saber qué incluye vuestra revisión anual.",mantenimiento
+133,¿Me cobraríais mucho por quitar un tornillo antirrobo que ha perdido su adaptador?,presupuestos
+134,¿Cuánto cuesta purgar el circuito de frenos después de cambiar el líquido?,presupuestos
+135,¿Vendéis bujías de iridio compatibles con un motor de cuatro cilindros o solo las convencionales?,recambios
+136,"He recibido un recordatorio de una cita que ya cancelé, ¿podéis confirmar la anulación?",citas
+137,Buenas tardes. La pantalla del navegador se reinicia continuamente.,averias
+138,ola teneis bombillas de matricula led homologadas?,recambios
+139,"Llevo tres intentos de cuadrar horarios, ¡mi calendario es un Tetris! ¿Os queda sitio la próxima semana?",citas
+140,"Fantástico, el manual del coche es más grueso que una novela. ¿Me resumís qué toca a los 120.000 km?",mantenimiento
+141,Mi coche tiene 30.000 km. ¿Procede cambiar las bujías o todavía es pronto?,mantenimiento
+142,"No sé si finalmente quedó registrada mi reserva, ¿podéis comprobarlo?",citas
+143,"No se m'encenen les llums de fre, però les de posició funcionen.",averias
+144,Tengo 60.000 km y me gustaría saber qué filtros corresponden en la próxima revisión.,mantenimiento
+145,Quin preu té muntar i equilibrar dos pneumàtics que porte jo?,presupuestos
+146,El depósito del limpiaparabrisas está casi vacío; ¿qué producto recomendáis para rellenarlo?,mantenimiento
+147,¿Se puede reservar cita sin haber sido cliente antes?,citas
+148,El maletero no se abre ni con el mando ni con el botón.,averias
+149,¿Podríais enviarme el presupuesto de la reparación a clienteficticio@example.org?,presupuestos
+150,La calefacción echa aire frío incluso después de media hora de conducción.,averias
+151,"Quisiera reservar dos huecos seguidos, uno para mi coche y otro para el de mi pareja.",citas
+152,"Me han dado un presupuesto de una reparación costosa, ¿podéis hacerme otra valoración económica?",presupuestos
+153,"No arranca ni con las pinzas, solo hace clic clic.",averias
+154,"aceite cambiado hace un año, solo 5000 km, toca sustituirlo?",mantenimiento
+155,Me gustaría comparar dos presupuestos: cambiar el embrague completo o solo el disco si fuera viable.,presupuestos
+156,El cotxe no arranca. Em podríeu fer un pressupost de la reparació després de diagnosticar-lo?,presupuestos
+157,Ayer noté que una rueda pierde aire cada pocas horas.,averias
+158,¿Me costaría lo mismo cambiar un rodamiento delantero que uno trasero?,presupuestos
+159,No necesito que me arregléis el aire acondicionado; solo estoy buscando el filtro antipolen.,recambios
+160,¿Tenéis un mando de sustitución compatible o tendría que buscar el original?,recambios
+161,"Hola, ¿qué precio tiene la diagnosis electrónica si luego decido no reparar el vehículo?",presupuestos
+162,¿Cuál es el plazo de suministro de un juego de discos de freno de 280 mm?,recambios
+163,"Recién recogido de la revisión, el motor empezó a sonar diferente y ahora falla al ralentí.",averias
+164,"Buenas, ¿tenéis a la venta tornillos antirrobo de rueda de medida M12?",recambios
+165,¿La revisión pre-ITV tiene un precio cerrado?,presupuestos
+166,Soy Dani de Prueba y quiero comprar un embellecedor de rueda que perdí ayer.,recambios
+167,¿Cada cuántos kilómetros recomendáis cambiar el aceite del motor de un diésel?,mantenimiento
+168,Al arrancar en frío se oye un golpeteo metálico durante unos segundos.,averias
+169,"Para limpiar el filtro del aire, ¿aconsejáis sustituirlo directamente en cada revisión?",mantenimiento
+170,Sóc nova al barri i voldria demanar hora per a fer la revisió dels 30.000 km.,citas
+171,"De moment no vull reservar hora, només saber el preu de canviar els amortidors.",presupuestos
+172,¿Qué tipo de lubricante usáis en las revisiones de motores con filtro de partículas?,mantenimiento
+173,Me interesa una valoración para reparar el techo solar que se queda atascado.,presupuestos
+174,Quisiera comprar un recipiente de expansión para el circuito refrigerante.,recambios
+175,"Quisiera saber el precio de las pastillas delanteras, únicamente las piezas.",recambios
+176,Cada quant s'ha de canviar el filtre de l'habitacle?,mantenimiento
+177,El mando del coche no abre y quisiera pasar esta tarde si me guardáis un hueco.,citas
+178,Quiero saber si se puede adquirir únicamente la goma de la escobilla en vez del juego completo.,recambios
+179,Busco un hueco antes de las vacaciones para revisar el sistema de refrigeración.,citas
+180,Quiero pedir hora para el cambio de aceite y de paso me decís cuánto me cobraréis.,citas
+181,"La última revisión fue en abril del año pasado, pero apenas he recorrido 2.000 km.",mantenimiento
+182,"Para un coche que pasa mucho tiempo parado, ¿recomendáis alguna revisión adicional?",mantenimiento
+183,"El coche va estupendo, salvo por el maravilloso detalle de que se apaga en marcha.",averias
+184,"No me entra la marcha atrás, las demás marchas sí funcionan.",averias
+185,Huele a gasolina dentro del habitáculo cuando paro en los semáforos.,averias
+186,El coche vibra y creo que necesita equilibrado. ¿Cuál es la tarifa por ese servicio?,presupuestos
+187,Me gustaría reservar por correo: reserva.ficticia@example.org. ¿Podéis confirmarme fecha?,citas
+188,Oigo un silbido al acelerar y sale humo negro por el escape.,averias
+189,"Mañana trabajo hasta tarde, ¿podría concertar una cita para el miércoles?",citas
+190,Quería saber si vendéis anticongelante de especificación G12 en garrafas de cinco litros.,recambios
+191,Creo que el alternador falla: las luces parpadean y sale el aviso de batería.,averias
+192,El tirador interior de mi puerta se ha partido. ¿Podéis localizar la pieza en color negro?,recambios
+193,Mi vehículo da un pequeño tirón al conectar el climatizador y después se para.,averias
+194,"Me dijeron que alternara las ruedas delanteras y traseras, ¿es una práctica recomendable?",mantenimiento
+195,"El aire acondicionado funciona bien, ¿merece la pena desinfectar los conductos?",mantenimiento
+196,Me llamo Álex Inventado y quiero consultar si debo renovar el líquido de la dirección.,mantenimiento
+197,"Qué alegría, otra grapa del paragolpes perdida. ¿Vendéis bolsas de grapas universales?",recambios
+198,"Buenas, la dirección se ha puesto dura de repente y aparece un volante rojo en el cuadro.",averias
+199,El cambio automático da un golpe fuerte al pasar de primera a segunda.,averias
+200,Busco el piloto trasero izquierdo de un compacto del año 2015.,recambios
