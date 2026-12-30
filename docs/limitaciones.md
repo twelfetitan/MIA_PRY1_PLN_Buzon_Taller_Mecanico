@@ -39,8 +39,7 @@ Con el umbral de 0.5, el modelo responde automáticamente al
 83.7 % sobre los mensajes contestados.
 
 El ahorro estimado es de 29.04 minutos diarios bajo los
-supuestos establecidos. Si aumenta el coste de los errores,
-el ahorro puede llegar a ser negativo.
+supuestos establecidos. 
 
 El sistema es un prototipo y requiere supervisión humana.
 No debe utilizarse para autorizar reparaciones o tomar
